@@ -1,5 +1,5 @@
 #include <iostream>
 
 int main() {
-    std::cout << "Interpreter starting\n";
+    std::cout << "Interprecter starting\n";
 }
